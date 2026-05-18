@@ -10,11 +10,11 @@ Currently working on WIP renderer - [mr-graphics](https://github.com/4J-company/
 
 #### Recent activity:
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#19](https://github.com/AMCP-Drones/drones/pull/19) in [AMCP-Drones/drones](https://github.com/AMCP-Drones/drones)
-2. 🗣 Commented on [#463](https://github.com/KomputeProject/kompute/pull/463#issuecomment-4440498182) in [KomputeProject/kompute](https://github.com/KomputeProject/kompute)
-3. 🎉 Merged PR [#18](https://github.com/AMCP-Drones/drones/pull/18) in [AMCP-Drones/drones](https://github.com/AMCP-Drones/drones)
-4. 💪 Opened PR [#18](https://github.com/AMCP-Drones/drones/pull/18) in [AMCP-Drones/drones](https://github.com/AMCP-Drones/drones)
-5. 🎉 Merged PR [#17](https://github.com/AMCP-Drones/drones/pull/17) in [AMCP-Drones/drones](https://github.com/AMCP-Drones/drones)
+1. ❌ Closed PR [#13](https://github.com/AMCP-Drones/drones/pull/13) in [AMCP-Drones/drones](https://github.com/AMCP-Drones/drones)
+2. 🎉 Merged PR [#19](https://github.com/AMCP-Drones/drones/pull/19) in [AMCP-Drones/drones](https://github.com/AMCP-Drones/drones)
+3. 💪 Opened PR [#19](https://github.com/AMCP-Drones/drones/pull/19) in [AMCP-Drones/drones](https://github.com/AMCP-Drones/drones)
+4. 🗣 Commented on [#463](https://github.com/KomputeProject/kompute/pull/463#issuecomment-4440498182) in [KomputeProject/kompute](https://github.com/KomputeProject/kompute)
+5. 🎉 Merged PR [#18](https://github.com/AMCP-Drones/drones/pull/18) in [AMCP-Drones/drones](https://github.com/AMCP-Drones/drones)
 <!--END_SECTION:activity-->
 
 #### Contact me here:
