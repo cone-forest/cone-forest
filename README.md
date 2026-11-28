@@ -10,7 +10,7 @@ Currently working on WIP renderer - [mr-graphics](https://github.com/4J-company/
 
 #### Recent activity:
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#13](https://github.com/AMCP-Drones/drones/pull/13) in [AMCP-Drones/drones](https://github.com/AMCP-Drones/drones)
+1. 💪 Opened PR [#17](https://github.com/4J-company/mr-importer/pull/17) in [4J-company/mr-importer](https://github.com/4J-company/mr-importer)
 2. 🎉 Merged PR [#19](https://github.com/AMCP-Drones/drones/pull/19) in [AMCP-Drones/drones](https://github.com/AMCP-Drones/drones)
 3. 💪 Opened PR [#19](https://github.com/AMCP-Drones/drones/pull/19) in [AMCP-Drones/drones](https://github.com/AMCP-Drones/drones)
 4. 🗣 Commented on [#463](https://github.com/KomputeProject/kompute/pull/463#issuecomment-4440498182) in [KomputeProject/kompute](https://github.com/KomputeProject/kompute)
