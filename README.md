@@ -10,11 +10,11 @@ Currently working on WIP renderer - [mr-graphics](https://github.com/4J-company/
 
 #### Recent activity:
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#13](https://github.com/cone-forest/meshoptimizer/pull/13) in [cone-forest/meshoptimizer](https://github.com/cone-forest/meshoptimizer)
-2. 💪 Opened PR [#11](https://github.com/cone-forest/meshoptimizer/pull/11) in [cone-forest/meshoptimizer](https://github.com/cone-forest/meshoptimizer)
-3. 💪 Opened PR [#10](https://github.com/cone-forest/meshoptimizer/pull/10) in [cone-forest/meshoptimizer](https://github.com/cone-forest/meshoptimizer)
-4. 💪 Opened PR [#1](https://github.com/cone-forest/CuRast/pull/1) in [cone-forest/CuRast](https://github.com/cone-forest/CuRast)
-5. 💪 Opened PR [#9](https://github.com/cone-forest/meshoptimizer/pull/9) in [cone-forest/meshoptimizer](https://github.com/cone-forest/meshoptimizer)
+1. 🗣 Commented on [#11](https://github.com/cone-forest/meshoptimizer/pull/11#issuecomment-7549744231) in [cone-forest/meshoptimizer](https://github.com/cone-forest/meshoptimizer)
+2. 💪 Opened PR [#13](https://github.com/cone-forest/meshoptimizer/pull/13) in [cone-forest/meshoptimizer](https://github.com/cone-forest/meshoptimizer)
+3. 💪 Opened PR [#11](https://github.com/cone-forest/meshoptimizer/pull/11) in [cone-forest/meshoptimizer](https://github.com/cone-forest/meshoptimizer)
+4. 💪 Opened PR [#10](https://github.com/cone-forest/meshoptimizer/pull/10) in [cone-forest/meshoptimizer](https://github.com/cone-forest/meshoptimizer)
+5. 💪 Opened PR [#1](https://github.com/cone-forest/CuRast/pull/1) in [cone-forest/CuRast](https://github.com/cone-forest/CuRast)
 <!--END_SECTION:activity-->
 
 #### Contact me here:
