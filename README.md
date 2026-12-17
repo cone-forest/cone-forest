@@ -10,11 +10,11 @@ Currently working on WIP renderer - [mr-graphics](https://github.com/4J-company/
 
 #### Recent activity:
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#106](https://github.com/4J-company/mr-graphics/pull/106) in [4J-company/mr-graphics](https://github.com/4J-company/mr-graphics)
-2. 🗣 Commented on [#11](https://github.com/cone-forest/meshoptimizer/pull/11#issuecomment-7549744231) in [cone-forest/meshoptimizer](https://github.com/cone-forest/meshoptimizer)
-3. 💪 Opened PR [#13](https://github.com/cone-forest/meshoptimizer/pull/13) in [cone-forest/meshoptimizer](https://github.com/cone-forest/meshoptimizer)
-4. 💪 Opened PR [#11](https://github.com/cone-forest/meshoptimizer/pull/11) in [cone-forest/meshoptimizer](https://github.com/cone-forest/meshoptimizer)
-5. 💪 Opened PR [#10](https://github.com/cone-forest/meshoptimizer/pull/10) in [cone-forest/meshoptimizer](https://github.com/cone-forest/meshoptimizer)
+1. 🚀 Published release [v4.0.0](https://github.com/4J-company/mr-importer/releases/tag/v4.0.0) in [4J-company/mr-importer](https://github.com/4J-company/mr-importer)
+2. 🎉 Merged PR [#17](https://github.com/4J-company/mr-importer/pull/17) in [4J-company/mr-importer](https://github.com/4J-company/mr-importer)
+3. 💪 Opened PR [#106](https://github.com/4J-company/mr-graphics/pull/106) in [4J-company/mr-graphics](https://github.com/4J-company/mr-graphics)
+4. 🗣 Commented on [#11](https://github.com/cone-forest/meshoptimizer/pull/11#issuecomment-7549744231) in [cone-forest/meshoptimizer](https://github.com/cone-forest/meshoptimizer)
+5. 💪 Opened PR [#13](https://github.com/cone-forest/meshoptimizer/pull/13) in [cone-forest/meshoptimizer](https://github.com/cone-forest/meshoptimizer)
 <!--END_SECTION:activity-->
 
 #### Contact me here:
