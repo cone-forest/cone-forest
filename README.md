@@ -10,11 +10,11 @@ Currently working on WIP renderer - [mr-graphics](https://github.com/4J-company/
 
 #### Recent activity:
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#15](https://github.com/4J-company/mr-contractor/pull/15) in [4J-company/mr-contractor](https://github.com/4J-company/mr-contractor)
-2. 🎉 Merged PR [#1](https://github.com/4J-company/work_contract/pull/1) in [4J-company/work_contract](https://github.com/4J-company/work_contract)
-3. 💪 Opened PR [#1](https://github.com/4J-company/work_contract/pull/1) in [4J-company/work_contract](https://github.com/4J-company/work_contract)
-4. 💪 Opened PR [#15](https://github.com/4J-company/mr-contractor/pull/15) in [4J-company/mr-contractor](https://github.com/4J-company/mr-contractor)
-5. 🎉 Merged PR [#14](https://github.com/4J-company/mr-contractor/pull/14) in [4J-company/mr-contractor](https://github.com/4J-company/mr-contractor)
+1. 💪 Opened PR [#14](https://github.com/cone-forest/meshoptimizer/pull/14) in [cone-forest/meshoptimizer](https://github.com/cone-forest/meshoptimizer)
+2. 🎉 Merged PR [#15](https://github.com/4J-company/mr-contractor/pull/15) in [4J-company/mr-contractor](https://github.com/4J-company/mr-contractor)
+3. 🎉 Merged PR [#1](https://github.com/4J-company/work_contract/pull/1) in [4J-company/work_contract](https://github.com/4J-company/work_contract)
+4. 💪 Opened PR [#1](https://github.com/4J-company/work_contract/pull/1) in [4J-company/work_contract](https://github.com/4J-company/work_contract)
+5. 💪 Opened PR [#15](https://github.com/4J-company/mr-contractor/pull/15) in [4J-company/mr-contractor](https://github.com/4J-company/mr-contractor)
 <!--END_SECTION:activity-->
 
 #### Contact me here:
